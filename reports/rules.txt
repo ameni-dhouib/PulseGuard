@@ -1,0 +1,14 @@
+Rules explaining the 'Autoencoder (MLP)' detector
+
+R1: IF Volume Flow RateRMS (10 s average deviation) <= -4.09  THEN ALARM
+      (covers 5126 points)
+
+R2: IF Volume Flow RateRMS (10 s average deviation) > -4.09
+      AND Accelerometer2RMS (10 s average deviation) <= 1.51
+      AND Thermocouple (10 s average deviation) <= -4.11  THEN ALARM
+      (covers 2473 points)
+
+R3: IF Volume Flow RateRMS (10 s average deviation) > -4.09
+      AND Accelerometer2RMS (10 s average deviation) > 1.51
+      AND Temperature (10 s variability) > 0.15  THEN ALARM
+      (covers 2893 points)

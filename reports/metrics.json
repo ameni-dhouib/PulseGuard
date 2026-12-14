@@ -1,0 +1,38 @@
+{
+  "Isolation Forest": {
+    "F1": 0.5588,
+    "Precision": 0.7722,
+    "Recall": 0.4378,
+    "FAR %": 15.2542,
+    "MAR %": 56.217,
+    "Median delay (s)": 42.0,
+    "F1 without filter": 0.5718
+  },
+  "PCA (Q statistic)": {
+    "F1": 0.6325,
+    "Precision": 0.8963,
+    "Recall": 0.4887,
+    "FAR %": 6.6772,
+    "MAR %": 51.1314,
+    "Median delay (s)": 63.0,
+    "F1 without filter": 0.6351
+  },
+  "Autoencoder (MLP)": {
+    "F1": 0.7393,
+    "Precision": 0.7509,
+    "Recall": 0.7281,
+    "FAR %": 28.5249,
+    "MAR %": 27.1939,
+    "Median delay (s)": 47.0,
+    "F1 without filter": 0.7414
+  },
+  "Rules (explaining Autoencoder (MLP))": {
+    "F1": 0.7216,
+    "Precision": 0.797,
+    "Recall": 0.6593,
+    "FAR %": 19.8361,
+    "MAR %": 34.0692,
+    "Median delay (s)": 57.0,
+    "Fidelity to detector": 0.8641
+  }
+}
